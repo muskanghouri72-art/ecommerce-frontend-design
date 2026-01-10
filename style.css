@@ -1,0 +1,1379 @@
+/* Import Inter Font from Figma Design */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f7f8fa; /* Light grey background for the body */
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif, Arial;
+}
+
+/* --- 1. THE MAIN PAGE CONTAINER --- */
+/* This ensures sections like Hero and Deals stack vertically */
+.container {
+    max-width: 1180px; 
+    margin: 0 auto;
+    padding: 0 15px;
+    display: block; /* Important: No flex here to prevent squashing */
+}
+
+/* --- 2. THE NEW HEADER CONTAINER --- */
+/* This forces the logo, search bar, and nav to be side-by-side */
+.header-container {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 0 15px;
+    display: flex; /* Keeps items in a row */
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* --- 3. HEADER TOP STYLING --- */
+.header-top {
+    padding: 20px 0;
+    border-bottom: 1px solid #e3e8ee;
+    background-color: #fff;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* --- 4. SEARCH BAR STYLING --- */
+.search-bar {
+    display: flex;
+    border: 2px solid #0d6efd;
+    border-radius: 8px;
+    overflow: hidden;
+    flex: 0 1 600px; /* Limits search bar width */
+    margin: 0 20px;
+}
+
+.search-bar input {
+    flex: 1;
+    border: none;
+    padding: 10px 15px;
+    outline: none;
+}
+
+.search-bar select {
+    border: none;
+    border-left: 1px solid #e3e8ee;
+    padding: 0 10px;
+    background: white;
+    cursor: pointer;
+    outline: none;
+}
+
+.search-btn {
+    background-color: #0d6efd;
+    color: white;
+    border: none;
+    padding: 0 25px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* --- 5. ICONS STYLING --- */
+.header-icons {
+    display: flex;
+    gap: 20px;
+}
+
+.icon-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #8b96a5;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.icon-item i {
+    font-size: 20px;
+    margin-bottom: 4px;
+}
+
+/* --- 6. NAVIGATION SECTION STYLING --- */
+.header-nav {
+    padding: 15px 0;
+    border-bottom: 1px solid #e3e8ee;
+    background-color: #fff;
+}
+
+/* These ensure your menu links stay side-by-side */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #1c1c1c;
+    font-weight: 500;
+    font-size: 15px;
+}
+
+.nav-settings {
+    display: flex;
+    gap: 20px;
+    font-size: 15px;
+    font-weight: 500;
+    color: #1c1c1c;
+}
+
+.nav-settings span {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+}
+.main-footer {
+    background-color: #fff;
+    padding: 40px 0 0 0;
+    margin-top: 50px;
+    border-top: 1px solid #e3e8ee;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr 1.5fr;
+    gap: 30px;
+    padding-bottom: 40px;
+}
+
+.footer-brand p {
+    color: #505050;
+    margin: 15px 0;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.social-icons {
+    display: flex;
+    gap: 12px;
+}
+
+.social-icons i {
+    background: #bdc4cd;
+    color: white;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 14px;
+}
+
+.footer-links h4, .footer-app h4 {
+    margin-bottom: 15px;
+    font-size: 16px;
+    color: #1c1c1c;
+}
+
+.footer-links a {
+    display: block;
+    text-decoration: none;
+    color: #8b96a5;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.footer-app img {
+    display: block;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+.footer-bottom {
+    background-color: #eff2f4;
+    padding: 20px 0;
+    color: #606060;
+    font-size: 14px;
+} /* Newsletter Section */
+.newsletter {
+    background-color: #eff2f4;
+    text-align: center;
+    padding: 40px 0;
+    margin-top: 40px;
+}
+
+.newsletter h3 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.newsletter p {
+    color: #606060;
+    margin-bottom: 20px;
+}
+
+.subscribe-form {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+.input-wrapper {
+    position: relative;
+    background: white;
+    border: 1px solid #e3e8ee;
+    border-radius: 6px;
+    padding: 0 10px;
+    display: flex;
+    align-items: center;
+}
+
+.input-wrapper i {
+    color: #8b96a5;
+    margin-right: 10px;
+}
+
+.input-wrapper input {
+    border: none;
+    padding: 10px 0;
+    outline: none;
+    width: 250px;
+}
+
+.subscribe-form button {
+    background: #0d6efd;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+/* Footer Styling */
+.main-footer {
+    background-color: white;
+    padding-top: 40px;
+    border-top: 1px solid #e3e8ee;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 2.5fr 1fr 1fr 1fr 1fr 1.5fr;
+    gap: 20px;
+    padding-bottom: 40px;
+}
+
+.footer-brand p {
+    color: #505050;
+    font-size: 16px;
+    line-height: 24px;
+    margin: 15px 0;
+}
+
+.social-links {
+    display: flex;
+    gap: 10px;
+}
+
+.social-links a {
+    width: 32px;
+    height: 32px;
+    background-color: #bdc4cd;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+}
+
+.link-group h4, .footer-app h4 {
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 15px;
+    color: #1c1c1c;
+}
+
+.link-group ul {
+    list-style: none;
+}
+
+.link-group ul li {
+    margin-bottom: 10px;
+}
+
+.link-group ul li a {
+    text-decoration: none;
+    color: #8b96a5;
+    font-size: 16px;
+}
+
+.footer-app img {
+    display: block;
+    margin-bottom: 10px;
+    width: 120px;
+}
+
+/* Footer Bottom */
+.footer-bottom {
+    background-color: #eff2f4;
+    padding: 20px 0;
+    border-top: 1px solid #e3e8ee;
+}
+
+.footer-bottom .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #606060;
+}
+
+.lang-select {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+/* --- NEWSLETTER SECTION --- */
+.newsletter {
+    background-color: #eff2f4;
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 40px;
+}
+
+.newsletter h3 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #1c1c1c;
+}
+
+.newsletter p {
+    color: #606060;
+    margin-bottom: 20px;
+}
+
+.subscribe-form {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+.input-wrapper {
+    background: white;
+    border: 1px solid #e3e8ee;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    padding: 0 12px;
+}
+
+.input-wrapper i {
+    color: #8b96a5;
+    margin-right: 10px;
+}
+
+.input-wrapper input {
+    border: none;
+    padding: 11px 0;
+    outline: none;
+    width: 250px;
+}
+
+.subscribe-form button {
+    background: #0d6efd;
+    color: white;
+    border: none;
+    padding: 0 20px;
+    border-radius: 6px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+/* --- FOOTER SECTION --- */
+.main-footer {
+    background-color: #fff;
+    padding-top: 40px;
+}
+
+.footer-content {
+    display: grid;
+    /* This creates the 6-column layout seen in your Figma */
+    grid-template-columns: 2.5fr 1fr 1fr 1fr 1fr 1.5fr;
+    gap: 30px;
+    padding-bottom: 40px;
+}
+
+.footer-brand p {
+    color: #505050;
+    font-size: 14px;
+    line-height: 1.5;
+    margin: 15px 0;
+}
+
+.social-links {
+    display: flex;
+    gap: 10px;
+}
+
+.social-links a {
+    width: 32px;
+    height: 32px;
+    background-color: #bdc4cd;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.link-group h4, .footer-app h4 {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: #1c1c1c;
+}
+
+.link-group ul {
+    list-style: none;
+}
+
+.link-group ul li {
+    margin-bottom: 10px;
+}
+
+.link-group ul li a {
+    text-decoration: none;
+    color: #8b96a5;
+    font-size: 14px;
+}
+
+.footer-app img {
+    display: block;
+    margin-bottom: 10px;
+}
+
+/* --- COPYRIGHT BAR --- */
+.footer-bottom {
+    background-color: #eff2f4;
+    padding: 20px 0;
+}
+
+.footer-bottom .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #606060;
+    font-size: 14px;
+}  /* Ensure footer columns are evenly spaced */
+.footer-content {
+    display: grid;
+    /* This creates the 5-column layout for links + the brand description */
+    grid-template-columns: 2fr 1fr 1fr 1fr 1fr 1fr; 
+    gap: 20px;
+    padding: 40px 0;
+    align-items: start;
+}
+
+/* Fix social icons to be circular and gray as per design */
+.social-links a {
+    width: 30px;
+    height: 30px;
+    background-color: #BDC4CD;
+    color: white;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 8px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+/* Style the App Store badges to stack vertically */
+.footer-app img {
+    display: block;
+    margin-top: 10px;
+    border-radius: 6px;
+}
+
+/* Ensure headings are bold */
+.link-group h4, .footer-app h4 {
+    font-weight: 600;
+    color: #1C1C1C;
+    margin-bottom: 15px;
+} 
+/* --- WEEK 2 HERO SECTION --- */
+.hero-section {
+    display: grid;
+    /* This creates the exact 3-column layout from Figma */
+    grid-template-columns: 250px 1fr 200px;
+    gap: 20px;
+    margin: 20px auto;
+    padding: 20px;
+    background: #fff;
+    border: 1px solid #e3e8ee;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+/* Sidebar Fixes */
+.category-sidebar {
+    padding-right: 10px;
+}
+
+.category-sidebar ul {
+    list-style: none;
+}
+
+.category-sidebar li {
+    padding: 10px 12px;
+    color: #505050;
+    cursor: pointer;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.category-sidebar li.active {
+    background: #E5F1FF;
+    font-weight: 600;
+    color: #1C1C1C;
+}
+
+/* Banner Column Fixes */
+.main-banner {
+    position: relative;
+    height: 400px; /* Matches the Figma Height in your screenshot */
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.main-banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Prevents image from squishing */
+}
+
+.banner-content {
+    position: absolute;
+    top: 40px;
+    left: 40px;
+    z-index: 2;
+}
+
+/* Learn more Button Style */
+.learn-more {
+    background: #FFFFFF;
+    color: #1C1C1C;
+    border: none;
+    padding: 10px 16px; /* Specific sizing to match Figma */
+    border-radius: 6px;
+    font-weight: 500;
+    cursor: pointer;
+    box-shadow: 0px 1px 2px rgba(56, 56, 56, 0.08);
+    margin-top: 15px;
+}
+/* Container for the Right Sidebar */
+.user-promo-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* The Blue Profile Card */
+.user-card {
+    background-color: #E3F0FF; /* Specific light blue from design */
+    padding: 15px;
+    border-radius: 6px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Avatar and Text Alignment */
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* The "US" Circle Icon */
+.avatar-circle {
+    width: 44px;
+    height: 44px;
+    background-color: #ADC8FF; /* Lighter icon blue */
+    border-radius: 50%; /* Makes it a perfect circle */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 500;
+    flex-shrink: 0;
+}
+
+/* Buttons inside the box */
+.join-btn {
+    background-color: #0D6EFD;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.login-btn {
+    background-color: white;
+    color: #0D6EFD;
+    border: 1px solid #E3E8EE;
+    padding: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+/* Promo Boxes below the card */
+.promo-card {
+    padding: 15px;
+    border-radius: 6px;
+    color: white;
+    font-size: 14px;
+}
+.promo-card.orange { background-color: #F38332; }
+.promo-card.blue { background-color: #55BDC3; }
+    /* DEALS AND OFFERS MAIN */
+.deals-section {
+    display: flex; /* Forces horizontal alignment */
+    width: 1180px; 
+    height: 240px; 
+    background: #FFFFFF;
+    border: 1px solid #DEE2E7;
+    border-radius: 6px;
+    margin: 20px auto;
+    overflow: hidden;
+}
+
+/* LEFT TIMER BOX */
+.deals-timer {
+    width: 281px;
+    padding: 20px;
+    border-right: 1px solid #E3E8EE;
+}
+
+.deals-title h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #1C1C1C;
+}
+
+.deals-title p {
+    color: #8B96A5;
+    margin-bottom: 18px;
+}
+
+.timer-display {
+    display: flex;
+    gap: 6px;
+}
+
+.time-block {
+    background: #606060;
+    color: #FFFFFF;
+    width: 45px;
+    height: 50px;
+    text-align: center;
+    border-radius: 4px;
+    font-size: 11px;
+    padding-top: 7px;
+}
+
+.time-block span {
+    font-weight: 700;
+    font-size: 16px;
+}
+
+/* PRODUCT GRID */
+.deals-grid {
+    display: flex;
+    flex: 1; /* Takes remaining width */
+}
+
+.deal-item {
+    flex: 1;
+    text-align: center;
+    padding: 20px 10px;
+    border-right: 1px solid #E3E8EE;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.deal-item:last-child {
+    border-right: none;
+}
+
+.deal-item img {
+    height: 140px;
+    width: auto;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.deal-item p {
+    font-size: 14px;
+    color: #1C1C1C;
+    margin-bottom: 7px;
+}
+
+.badge {
+    background: #FFE3E3;
+    color: #EB001B;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 3px 13px;
+    border-radius: 20px;
+}
+   /* Main Section Container */
+.home-outdoor-section {
+    display: flex;
+    max-width: 1180px;
+    height: 257px;
+    margin: 20px auto;
+    background: #fff;
+    border: 1px solid #DEE2E7;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+/* Sidebar Banner */
+.banner-sidebar {
+    width: 280px;
+    padding: 20px;
+    background-image: url('assets/assets/Image/backgrounds/Group 969.png');
+    background-size: cover;
+    background-position: center;
+}
+
+.banner-sidebar h3 {
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 26px;
+    margin-bottom: 18px;
+    width: 150px;
+}
+
+.source-btn {
+    background: #fff;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    font-weight: 500;
+    cursor: pointer;
+    box-shadow: 0px 1px 2px rgba(56, 56, 56, 0.08);
+}
+
+/* Product Grid (4x2) */
+.product-grid {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+}
+
+.product-card {
+    border-left: 1px solid #EEEEEE;
+    border-bottom: 1px solid #EEEEEE;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.card-info h4 {
+    font-size: 14px;
+    font-weight: 400;
+    color: #1C1C1C;
+    margin-bottom: 4px;
+}
+
+.card-info p {
+    font-size: 13px;
+    color: #8B96A5;
+}
+
+.product-card img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    align-self: flex-end; /* Places image at bottom right */
+}  
+/* Container for the whole section */
+.category-section {
+    display: flex; /* Sidebar and Grid side-by-side */
+    max-width: 1180px;
+    height: 257px;
+    margin: 20px auto;
+    background: #fff;
+    border: 1px solid #DEE2E7;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+/* Sidebar Banner styling */
+.category-banner {
+    width: 280px;
+    padding: 20px;
+}
+
+.electronics-banner {
+    background-image: url('assets/assets/Image/backgrounds/image 98.png');
+    background-size: cover;
+    background-position: center;
+}
+
+/* THE GRID FIX: This is what stops the vertical stacking */
+.category-grid {
+    flex: 1; /* Take up remaining space */
+    display: grid; 
+    grid-template-columns: repeat(4, 1fr); /* Force 4 columns across */
+    grid-template-rows: repeat(2, 1fr);    /* Force 2 rows down */
+}
+
+/* Individual Card Styling */
+.category-card {
+    border-left: 1px solid #EEEEEE;
+    border-bottom: 1px solid #EEEEEE;
+    padding: 10px 15px;
+    display: flex; /* Aligns text left, image right */
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.card-info h4 {
+    font-size: 14px;
+    font-weight: 400;
+    margin-bottom: 5px;
+}
+
+.card-info p {
+    font-size: 13px;
+    color: #8B96A5;
+}
+
+.category-card img {
+    width: 65px; /* Size images so they fit in the grid cell */
+    height: 65px;
+    object-fit: contain;
+    align-self: flex-end; /* Push to bottom-right corner */
+}
+/* RFQ Section Container */
+.rfq-section {
+    max-width: 1180px;
+    height: 420px;
+    margin: 20px auto;
+    border-radius: 6px;
+    background-image: url('assets/assets/Image/backgrounds/Group 982.png');
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
+    position: relative;
+}
+
+/* Overlay for layout */
+.rfq-overlay {
+    background: linear-gradient(90deg, #2C7CF1 0%, rgba(0, 209, 255, 0.5) 100%);
+    width: 100%;
+    height: 100%;
+    display: flex;
+    padding: 40px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Left Info Text */
+.rfq-info {
+    color: #fff;
+    max-width: 440px;
+}
+
+.rfq-info h2 {
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+/* The White Form Box */
+.rfq-form-container {
+    background: #FFFFFF;
+    padding: 30px;
+    border-radius: 6px;
+    width: 490px;
+    box-shadow: 0px 1px 3px rgba(56, 56, 56, 0.1);
+}
+
+.rfq-form-container h3 {
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: #1C1C1C;
+}
+
+.rfq-form-container input, 
+.rfq-form-container textarea, 
+.rfq-form-container select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #DEE2E7;
+    border-radius: 6px;
+    font-family: inherit;
+}
+
+.rfq-form-container textarea {
+    height: 80px;
+    resize: none;
+}
+
+/* Quantity and Pcs row */
+.form-row {
+    display: flex;
+    gap: 10px;
+}
+
+.form-row input {
+    flex: 2;
+}
+
+.form-row select {
+    flex: 1;
+}
+
+/* Blue Submit Button */
+.rfq-btn {
+    background: #127FFF;
+    color: #fff;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    font-weight: 500;
+    cursor: pointer;
+}
+    /* Container for Recommended Section */
+.recommended-section {
+    max-width: 1180px;
+    margin: 30px auto;
+}
+
+.section-title {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #1C1C1C;
+}
+
+/* 5-Column Grid Fix */
+.recommended-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr); /* 5 equal columns */
+    gap: 20px; /* Spacing between cards */
+}
+
+/* Individual Vertical Card */
+.item-card {
+    background: #FFFFFF;
+    border: 1px solid #E0E7E9;
+    border-radius: 6px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: 0.3s;
+}
+
+.item-card:hover {
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.item-card img {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+/* Price and Text Alignment */
+.item-info {
+    align-self: flex-start; /* Aligns text to the left */
+}
+
+.item-info .price {
+    display: block;
+    font-weight: 600;
+    font-size: 16px;
+    color: #1C1C1C;
+    margin-bottom: 5px;
+}
+
+.item-info p {
+    font-size: 14px;
+    color: #8B96A5;
+    line-height: 20px;
+} 
+/* Container spacing to match 1180px width */
+.extra-services {
+    max-width: 1180px;
+    margin: 40px auto;
+}
+
+.extra-services .section-title {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 24px;
+    color: #1C1C1C;
+}
+
+/* 4-column grid with 20px gap */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+/* Card container */
+.service-card {
+    background: #FFFFFF;
+    border: 1px solid #DEE2E7;
+    border-radius: 6px;
+    overflow: visible; /* Changed from hidden to show the overlapping icon */
+    position: relative;
+    height: 200px; /* Fixed height to match design */
+}
+
+/* Background image part */
+/* CORRECTED CSS FOR CLEAR IMAGES */
+.service-img {
+    height: 120px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 6px 6px 0 0;
+    
+    /* REMOVE THESE LINES: they cause the white mask effect */
+    /* background-blend-mode: multiply; */
+    /* background-color: rgba(0,0,0,0.05); */
+
+    /* OPTIONAL: A very light bottom-to-top shadow to make text/icon pop */
+    background-image: linear-gradient(180deg, rgba(0,0,0,0) 60%, rgba(0,0,0,0.1) 100%);
+}
+
+/* Ensure the card itself doesn't have an opacity setting */
+.service-card {
+    background: #FFFFFF;
+    border: 1px solid #DEE2E7;
+    border-radius: 6px;
+    overflow: visible;
+    position: relative;
+    opacity: 1; /* Ensure this is 1 */
+}
+
+/* Content area for text */
+.service-content {
+    padding: 16px 20px;
+    background: #fff;
+    border-radius: 0 0 6px 6px;
+}
+
+/* The Blue Circular Icon */
+.service-icon {
+    width: 55px;
+    height: 55px;
+    background: #D1E7FF; /* Light blue background */
+    border: 2px solid #FFFFFF; /* White border seen in Figma */
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 92px; /* Positions center of icon on the line (120px height - 28px) */
+    right: 20px;
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Text styling */
+.service-content p {
+    font-size: 16px;
+    font-weight: 500;
+    color: #1C1C1C;
+    line-height: 22px;
+    margin: 0;
+    max-width: 140px; /* Forces wrap exactly like "Industry Hubs" in design */
+}
+/* Suppliers Section Container */
+.suppliers-section {
+    max-width: 1177px;
+    height: 138px;
+    margin: 40px auto;
+}
+
+.suppliers-section .section-title {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #1C1C1C;
+}
+
+/* 5-Column Grid */
+.suppliers-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(2, auto);
+    row-gap: 15px; /* Vertical space between rows */
+    column-gap: 10px;
+}
+
+/* Supplier Card Layout */
+.supplier-item {
+    display: flex;
+    align-items: flex-start; /* Align flag to the top of the text lines */
+    gap: 12px;
+}
+
+.supplier-item img {
+    width: 28px;
+    height: 20px;
+    object-fit: cover;
+    border-radius: 2px;
+    margin-top: 2px; /* Slight adjustment for alignment */
+}
+
+/* Typography */
+.supplier-info span {
+    display: block;
+    font-size: 16px;
+    color: #1C1C1C;
+    line-height: 24px;
+}
+
+.supplier-info p {
+    font-size: 13px;
+    color: #8B96A5; /* Muted grey for shop URLs */
+    margin: 0;
+}
+/* Layout Container */
+.page-wrapper {
+    display: flex;
+    gap: 28px;
+    max-width: 1180px;
+    margin: 20px auto;
+}
+
+/* Sidebar Container */
+.sidebar {
+    width: 240px;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column; /* Forces vertical stacking */
+}
+
+/* Filter Group Containers */
+.filter-group {
+    border-top: 1px solid #DEE2E7;
+    padding: 20px 0;
+    display: flex;
+    flex-direction: column; /* Ensures labels stack vertically */
+    gap: 8px; /* Spacing between checkboxes/links */
+}
+
+/* Sidebar Headings */
+.filter-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.filter-head h4 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1C1C1C;
+}
+
+/* Links and Checkbox Labels */
+.filter-links { 
+    list-style: none; 
+    padding: 0; 
+    margin: 0;
+}
+
+.filter-links li, 
+.filter-group label {
+    display: flex; /* Helps align checkbox and text */
+    align-items: center;
+    gap: 12px;
+    color: #505050;
+    font-size: 14px;
+    cursor: pointer;
+    padding: 4px 0;
+}
+
+/* Remove default link styling */
+.filter-links li {
+    padding: 6px 0;
+}
+
+/* Price Range Inputs */
+.price-inputs {
+    display: flex;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.input-container {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+/* THE CARD FIX */
+.card {
+    display: flex; /* Image on Left, Info on Right */
+    align-items: flex-start;
+    background: #fff;
+    border: 1px solid #DEE2E7;
+    border-radius: 6px;
+    padding: 20px;
+    margin-bottom: 12px;
+}
+
+/* THE IMAGE FIX */
+.img-wrap {
+    width: 210px;  /* FIXED WIDTH from Figma */
+    height: 210px; /* FIXED HEIGHT from Figma */
+    flex-shrink: 0; 
+    margin-right: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.img-wrap img {
+    /* This makes the small images fill the 210px container */
+    width: 100%; 
+    height: 100%;
+    object-fit: contain; 
+}
+
+/* THE INFO FIX */
+.info {
+    flex: 1; /* Forces text area to occupy the rest of the card */
+}
+
+.info h3 {
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 8px;
+    color: #1C1C1C;
+}
+
+/* PAGINATOR STYLES */
+.pagination-container {
+    display: flex;
+    justify-content: flex-end; /* Aligns to the right of the product area */
+    align-items: center;
+    margin-top: 30px;
+    gap: 10px;
+}
+
+.show-select {
+    padding: 8px;
+    border: 1px solid #DEE2E7;
+    border-radius: 6px;
+    background: #fff;
+}
+
+.page-numbers {
+    display: flex;
+    border: 1px solid #DEE2E7;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.page-btn {
+    padding: 10px 15px;
+    background: #fff;
+    border: none;
+    border-right: 1px solid #DEE2E7;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.page-btn:last-child { border-right: none; }
+.page-btn.active { background: #EEEEEE; color: #1C1C1C; }
+.page-btn.arrow { background: #fff; }
+   
+/* --- TOP BAR LAYOUT --- */
+.top-bar {
+    background: #fff;
+    border: 1px solid #DEE2E7;
+    border-radius: 6px;
+    padding: 12px 15px;
+    display: flex; /* Enables Flexbox */
+    justify-content: space-between; /* Pushes content to left and right ends */
+    align-items: center; /* Vertically centers all elements */
+    margin-bottom: 20px;
+}
+
+/* Grouping the right-side elements (Verified + Dropdown) */
+.top-bar-right {
+    display: flex;
+    align-items: center;
+    gap: 16px; /* Space between Verified and Featured */
+}
+
+/* Styling the Checkbox & Label */
+.verified-group {
+    display: flex;
+    align-items: center;
+    gap: 8px; /* Space between box and text */
+    font-size: 14px;
+    color: #1C1C1C;
+    cursor: pointer;
+}
+
+/* Styling the Featured Select */
+.top-bar select {
+    padding: 6px 10px;
+    border: 1px solid #DEE2E7;
+    border-radius: 6px;
+    background: #fff;
+    font-size: 14px;
+}
+
+/* Grid/List View Icons */
+.view-toggle {
+    display: flex;
+    border: 1px solid #DEE2E7;
+    border-radius: 6px;
+    overflow: hidden;
+    margin-left: 10px;
+}
+
+.view-btn {
+    padding: 8px;
+    background: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+.view-btn.active {
+    background: #EFF2F4; /* Light gray active state */
+}

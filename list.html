@@ -1,0 +1,304 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecommerce - Week 1</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+    <div class="header-top">
+        <div class="header-container">
+            <div class="logo">
+                <img src="assets/assets/Layout/Brand/logo-colored.png" alt="Brand Logo" height="40">
+            </div>
+
+            <div class="search-bar">
+                <input type="text" placeholder="Search">
+                <select>
+                    <option>All category</option>
+                </select>
+                <button class="search-btn">Search</button>
+            </div>
+
+            <div class="header-icons">
+                <div class="icon-item">
+                    <i class="fa-regular fa-user"></i>
+                    <span>Profile</span>
+                </div>
+                <div class="icon-item">
+                    <i class="fa-regular fa-comment-dots"></i>
+                    <span>Message</span>
+                </div>
+                <div class="icon-item">
+                    <i class="fa-regular fa-heart"></i>
+                    <span>Orders</span>
+                </div>
+                <div class="icon-item">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span>My cart</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <nav class="header-nav">
+        <div class="header-container">
+            <ul class="nav-links">
+                <li><a href="#"><i class="fa-solid fa-bars"></i> All category</a></li>
+                <li><a href="#">Hot offers</a></li>
+                <li><a href="#">Gift boxes</a></li>
+                <li><a href="#">Projects</a></li>
+                <li><a href="#">Menu item</a></li>
+                <li><a href="#">Help <i class="fa-solid fa-chevron-down"></i></a></li>
+            </ul>
+            <div class="nav-settings">
+                <span>English, USD <i class="fa-solid fa-chevron-down"></i></span>
+                <span>Ship to <i class="fa-solid fa-chevron-down"></i></span>
+            </div>
+        </div>
+    </nav>
+</header>
+<main class="container page-wrapper">
+    <aside class="sidebar">
+        <div class="filter-group">
+            <div class="filter-head"><h4>Category</h4><img src="assets/assets/Layout/Form/input-group/Icon/control/Vector2.png"></div>
+            <ul class="filter-links">
+                <li>Mobile accessory</li><li>Electronics</li><li>Smartphones</li><li>Modern tech</li><li class="blue-text">See all</li>
+            </ul>
+        </div>
+
+        <div class="filter-group">
+            <div class="filter-head"><h4>Brands</h4><img src="assets/assets/Layout/Form/input-group/Icon/control/Vector2.png"></div>
+            <label><input type="checkbox"> Samsung</label>
+            <label><input type="checkbox" checked> Apple</label>
+            <label><input type="checkbox"> Huawei</label>
+            <label><input type="checkbox"> Pocco</label>
+            <label><input type="checkbox"> Lenovo</label>
+            <p class="blue-text">See all</p>
+        </div>
+
+        <div class="filter-group">
+            <div class="filter-head"><h4>Features</h4><img src="assets/assets/Layout/Form/input-group/Icon/control/Vector2.png"></div>
+            <label><input type="checkbox"> Metallic</label>
+            <label><input type="checkbox"> Plastic cover</label>
+            <label><input type="checkbox"> 8GB Ram</label>
+            <label><input type="checkbox"> Super power</label>
+            <label><input type="checkbox"> Large Memory</label>
+            <p class="blue-text">See all</p>
+        </div>
+
+        <div class="filter-group">
+            <div class="filter-head"><h4>Price range</h4><img src="assets/assets/Layout/Form/input-group/Icon/control/Vector2.png"></div>
+            <div class="slider-box">
+                <div class="track"></div>
+                <div class="handle left"></div>
+                <div class="handle right"></div>
+            </div>
+            <div class="price-inputs">
+                <div class="input-container"><label>Min</label><input type="number" placeholder="0"></div>
+                <div class="input-container"><label>Max</label><input type="number" placeholder="999999"></div>
+            </div>
+            <button class="btn-apply">Apply</button>
+        </div>
+
+        <div class="filter-group">
+            <div class="filter-head"><h4>Condition</h4><img src="assets/assets/Layout/Form/input-group/Icon/control/Vector2.png"></div>
+            <label><input type="radio" name="cond" checked> Any</label>
+            <label><input type="radio" name="cond"> Refurbished</label>
+            <label><input type="radio" name="cond"> Brand new</label>
+            <label><input type="radio" name="cond"> Old items</label>
+        </div>
+
+        <div class="filter-group">
+            <div class="filter-head"><h4>Ratings</h4><img src="assets/assets/Layout/Form/input-group/Icon/control/Vector2.png"></div>
+            <label><input type="checkbox"> <span class="stars">★★★★★</span></label>
+            <label><input type="checkbox"> <span class="stars">★★★★☆</span></label>
+            <label><input type="checkbox"> <span class="stars">★★★☆☆</span></label>
+            <label><input type="checkbox"> <span class="stars">★★☆☆☆</span></label>
+        </div>
+    </aside>
+
+    <section class="content-area">
+        <div class="top-bar">
+            <span>12,911 items in <b>Mobile accessory</b></span>
+            <div class="top-actions">
+                <label><input type="checkbox" checked> Verified only</label>
+                <select><option>Featured</option></select>
+                <div class="toggle-icon"><img src="assets/assets/Layout/Form/input-group/Icon/control/Vector.png"></div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="img-wrap"><img src="assets/assets/Image/tech/image 33.png"></div>
+            <div class="info">
+                <div class="title-row"><h3>Canon Cmera EOS 2000, Black 10x zoom</h3><i class="fa-regular fa-heart"></i></div>
+                <div class="price"><b>$998.00</b> <del>$1128.00</del></div>
+                <div class="stats"><span class="stars">★★★★☆</span> <span class="rating">7.5</span> • 154 orders • <span class="green">Free Shipping</span></div>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                <a href="#">View details</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="img-wrap"><img src="assets/assets/Image/tech/image 23.png"></div>
+            <div class="info">
+                <div class="title-row"><h3>GoPro HERO6 4K Action Camera - Black</h3><i class="fa-regular fa-heart"></i></div>
+                <div class="price"><b>$998.00</b></div>
+                <div class="stats"><span class="stars">★★★★☆</span> <span class="rating">7.5</span> • 154 orders • <span class="green">Free Shipping</span></div>
+                <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                <a href="#">View details</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="img-wrap"><img src="assets/assets/Image/tech/image 32.png"></div>
+            <div class="info">
+                <div class="title-row"><h3>Microsoft Surface Laptop 4</h3><i class="fa-regular fa-heart"></i></div>
+                <div class="price"><b>$998.00</b></div>
+                <div class="stats"><span class="stars">★★★★☆</span> <span class="rating">7.5</span> • 154 orders • <span class="green">Free Shipping</span></div>
+                <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                <a href="#">View details</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="img-wrap"><img src="assets/assets/Image/tech/image 34.png"></div>
+            <div class="info">
+                <div class="title-row"><h3>Apple MacBook Pro 13-inch</h3><i class="fa-regular fa-heart"></i></div>
+                <div class="price"><b>$998.00</b></div>
+                <div class="stats"><span class="stars">★★★★☆</span> <span class="rating">7.5</span> • 154 orders • <span class="green">Free Shipping</span></div>
+                <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                <a href="#">View details</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="img-wrap"><img src="assets/assets/Image/tech/8.png"></div>
+            <div class="info">
+                <div class="title-row"><h3>Amazfit GTS 2 Mini Smart Watch</h3><i class="fa-regular fa-heart"></i></div>
+                <div class="price"><b>$998.00</b> <del>$1128.00</del></div>
+                <div class="stats"><span class="stars">★★★★☆</span> <span class="rating">7.5</span> • 154 orders • <span class="green">Free Shipping</span></div>
+                <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                <a href="#">View details</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="img-wrap"><img src="assets/assets/Image/tech/image 86.png"></div>
+            <div class="info">
+                <div class="title-row"><h3>Wireless Bluetooth Headphones White</h3><i class="fa-regular fa-heart"></i></div>
+                <div class="price"><b>$998.00</b></div>
+                <div class="stats"><span class="stars">★★★★☆</span> <span class="rating">7.5</span> • 154 orders • <span class="green">Free Shipping</span></div>
+                <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                <a href="#">View details</a>
+            </div>
+        </div>
+        <div class="pagination-container">
+    <select class="show-select">
+        <option>Show 10</option>
+        <option>Show 20</option>
+        <option>Show 50</option>
+    </select>
+    
+    <div class="page-numbers">
+        <button class="page-btn arrow"><i class="fa-solid fa-chevron-left"></i></button>
+        <button class="page-btn active">1</button>
+        <button class="page-btn">2</button>
+        <button class="page-btn">3</button>
+        <button class="page-btn arrow"><i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+</div>
+    </section>
+
+</main><section class="newsletter">
+        <h3>Subscribe on our newsletter</h3>
+        <p>Get daily news on upcoming offers from many suppliers all over the world</p>
+        <div class="subscribe-form">
+            <div class="input-wrapper">
+                <i class="fa-regular fa-envelope"></i>
+                <input type="email" placeholder="Email">
+            </div>
+            <button>Subscribe</button>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <div class="logo">
+                   <img src="assets/assets/Layout/Brand/logo-colored.png" alt="Brand Logo" height="35">
+                </div>
+                <p>Best information about the company gies here but now lorem ipsum is</p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="link-group">
+                <h4>About</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Find store</a></li>
+                    <li><a href="#">Categories</a></li>
+                    <li><a href="#">Blogs</a></li>
+                </ul>
+            </div>
+
+            <div class="link-group">
+                <h4>Partnership</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Find store</a></li>
+                    <li><a href="#">Categories</a></li>
+                    <li><a href="#">Blogs</a></li>
+                </ul>
+            </div>
+
+            <div class="link-group">
+                <h4>Information</h4>
+                <ul>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Money Refund</a></li>
+                    <li><a href="#">Shipping</a></li>
+                    <li><a href="#">Contact us</a></li>
+                </ul>
+            </div>
+
+            <div class="link-group">
+                <h4>For users</h4>
+                <ul>
+                    <li><a href="#">Login</a></li>
+                    <li><a href="#">Register</a></li>
+                    <li><a href="#">Settings</a></li>
+                    <li><a href="#">My Orders</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-app">
+                <h4>Get app</h4>
+                <img src="assets/assets/Layout/Misc/market-button.png" alt="App Store" width="120">
+<img src="assets/assets/Layout/Misc/Group.png" alt="Google Play" width="120">
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <p>© 2023 Ecommerce.</p>
+                <div class="lang-select">
+                    <span>English</span>
+                    <i class="fa-solid fa-chevron-up"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
